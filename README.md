@@ -6,7 +6,7 @@ This project is to demonstrate some code snippets.
 This solution used Python 3.12. Most Version 3's should work.  There are no other libs used. 
 
 ## Example 1
-[DistrictBranch2CSV.py](Examples\DistrictBranch2CSV.py ) - 
+[DistrictBranch2CSV.py](Examples/DistrictBranch2CSV.py ) - 
   This program creates a csv file with "District,Branch" on each line. There are 179 branches. Not all branches are assigned a District. For those not assigned a District, then give them default District 86.       
 
 | File | Type |    
