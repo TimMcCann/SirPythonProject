@@ -7,7 +7,7 @@ This solution used Python 3.12. Most Version 3's should work.  There are no othe
 
 ## Example 1
 [DistrictBranch2CSV.py](Examples/DistrictBranch2CSV.py ) - 
-  This program creates a csv file with "District,Branch" on each line. There are 179 branches. Not all branches are assigned a District. For those not assigned a District, then give them default District 86.       
+  This program creates a csv file with "Branch,District" on each line. There are 179 branches. Not all branches are assigned a District. For those not assigned a District, then give them default District 86.       
 
 | File | Type |    
 | ---- | ---- |   
@@ -29,14 +29,14 @@ This solution used Python 3.12. Most Version 3's should work.  There are no othe
    "9": [20, 28, 32, 54, 85, 104, 119, 125]
 }
 ```
-And the output file (csv) sample below.  
+And the output file (csv) sample below. Branch has to be first column for vlookup in excel to work.  
 ```cmd
-district,branch
-1,37
-1,45
-1,52
+branch,district
+37,1
+45,1
+52,1
 ...
-86,179
+179,86
 ```  
    
 # Appendix  

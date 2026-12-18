@@ -1,6 +1,8 @@
 import json
 import csv
 
+from seaborn.external.docscrape import header
+
 """
 Name: Help_Sir
 Purpose: Supporting Functions
@@ -29,12 +31,11 @@ def read_district_json(district_file_json):
     return district_b_list
 
 
-def write_district_csv(district_file_csv,db_list):
+def write_my_csv(file_csv_name,db_list, csv_header):
     # write output csv file
-    header = ["district", "branch"]
-    with open(district_file_csv, "w", newline="", encoding="utf-8") as f:
+    with open(file_csv_name, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(header)
+        writer.writerow(csv_header)
         writer.writerows(db_list)
 
 
